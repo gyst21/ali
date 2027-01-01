@@ -1,0 +1,12 @@
+没有加载授权,#genre#
+没有加载授权,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+返回重启软件,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+再次启动即可,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+返回重启软件,#genre#
+没有加载授权,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+返回重启软件,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+再次启动即可,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+再次启动即可,#genre#
+没有加载授权,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+返回重启软件,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
+再次启动即可,http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
